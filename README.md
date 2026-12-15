@@ -183,9 +183,11 @@
 
 ### 🛜 Data
 
-- [English Wikipedia: October 2026 articles 27GB](https://academictorrents.com/details/82075af82e83b99e9a4c6ef17e564947efe65a66)
-- [Wikidata: Latest December 2026 JSON dump 172GB](https://dumps.wikimedia.org/wikidatawiki/20261201/?utm_source=chatgpt.com)
-- [The whole planet's map](https://download.geofabrik.de/)
+- [English Wikipedia: October 2026 articles 27GB](https://academictorrents.com/details/82075af82e83b99e9a4c6ef17e564947efe65a66) - Wikipedia
+- [Wikidata: Latest December 2026 JSON dump 172GB](https://dumps.wikimedia.org/wikidatawiki/20261201/?utm_source=chatgpt.com) - Wikipedia
+- [The whole planet's map](https://download.geofabrik.de/) - Openstreetmap
+- [Library of world's greatest literature](https://bettergutenberg.org/) - Better Guttenberg
+- 
 
   
 
